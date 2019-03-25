@@ -1,5 +1,7 @@
 Here is automatically generated list of voices supported by the oddcast.com demo:
 
+All of these voices are available in an object called `voices` included in the library, with names lowercased so for example "Laila" would be defined as a property `laila` in the `voices` object.
+
 ## Arabic
 
 |Name|Gender|Dialect|
